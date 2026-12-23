@@ -1,5 +1,11 @@
 # Changelog
 
+## [9.0.2](https://github.com/npm/init-package-json/compare/v9.0.1...v9.0.2) (2026-12-23)
+### Dependencies
+* [`613f70f`](https://github.com/npm/init-package-json/commit/613f70fedd685beae036517a8857a601c6215581) [#368](https://github.com/npm/init-package-json/pull/368) bump @npmcli/config from 10.14.1 to 11.2.1 (#368)
+### Chores
+* [`1076323`](https://github.com/npm/init-package-json/commit/1076323be0206fab8e2c1413f85bc704b35057c0) [#370](https://github.com/npm/init-package-json/pull/370) bump @npmcli/template-oss from 5.3.0 to 5.4.0 (#370) (@dependabot[bot], @jeffkl, @Copilot)
+
 ## [9.0.1](https://github.com/npm/init-package-json/compare/v9.0.0...v9.0.1) (2026-11-17)
 ### Dependencies
 * [`3d7ccba`](https://github.com/npm/init-package-json/commit/3d7ccba9f204e9c9e81869ab53a5fc8c51e97048) [#365](https://github.com/npm/init-package-json/pull/365) bump @npmcli/package-json from 8.0.0 to 8.0.1 (#365) (@jeffkl, @Copilot)
